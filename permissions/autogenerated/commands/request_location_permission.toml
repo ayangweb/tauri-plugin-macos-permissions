@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-request-location-permission"
+description = "Enables the request_location_permission command without any pre-configured scope."
+commands.allow = ["request_location_permission"]
+
+[[permission]]
+identifier = "deny-request-location-permission"
+description = "Denies the request_location_permission command without any pre-configured scope."
+commands.deny = ["request_location_permission"]

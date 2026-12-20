@@ -16,6 +16,13 @@ Default permissions for the plugin
 - `allow-request-camera-permission`
 - `allow-check-input-monitoring-permission`
 - `allow-request-input-monitoring-permission`
+- `allow-get-location-permission-status`
+- `allow-check-location-permission`
+- `allow-request-location-permission`
+- `allow-get-notification-settings`
+- `allow-get-notification-permission-status`
+- `allow-check-notification-permission`
+- `allow-request-notification-permission`
 
 ## Permission Table
 
@@ -133,6 +140,32 @@ Denies the check_input_monitoring_permission command without any pre-configured 
 <tr>
 <td>
 
+`macos-permissions:allow-check-location-permission`
+
+</td>
+<td>
+
+Enables the check_location_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-check-location-permission`
+
+</td>
+<td>
+
+Denies the check_location_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
 `macos-permissions:allow-check-microphone-permission`
 
 </td>
@@ -159,6 +192,32 @@ Denies the check_microphone_permission command without any pre-configured scope.
 <tr>
 <td>
 
+`macos-permissions:allow-check-notification-permission`
+
+</td>
+<td>
+
+Enables the check_notification_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-check-notification-permission`
+
+</td>
+<td>
+
+Denies the check_notification_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
 `macos-permissions:allow-check-screen-recording-permission`
 
 </td>
@@ -178,6 +237,84 @@ Enables the check_screen_recording_permission command without any pre-configured
 <td>
 
 Denies the check_screen_recording_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:allow-get-location-permission-status`
+
+</td>
+<td>
+
+Enables the get_location_permission_status command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-get-location-permission-status`
+
+</td>
+<td>
+
+Denies the get_location_permission_status command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:allow-get-notification-permission-status`
+
+</td>
+<td>
+
+Enables the get_notification_permission_status command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-get-notification-permission-status`
+
+</td>
+<td>
+
+Denies the get_notification_permission_status command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:allow-get-notification-settings`
+
+</td>
+<td>
+
+Enables the get_notification_settings command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-get-notification-settings`
+
+</td>
+<td>
+
+Denies the get_notification_settings command without any pre-configured scope.
 
 </td>
 </tr>
@@ -289,6 +426,32 @@ Denies the request_input_monitoring_permission command without any pre-configure
 <tr>
 <td>
 
+`macos-permissions:allow-request-location-permission`
+
+</td>
+<td>
+
+Enables the request_location_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-request-location-permission`
+
+</td>
+<td>
+
+Denies the request_location_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
 `macos-permissions:allow-request-microphone-permission`
 
 </td>
@@ -308,6 +471,32 @@ Enables the request_microphone_permission command without any pre-configured sco
 <td>
 
 Denies the request_microphone_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:allow-request-notification-permission`
+
+</td>
+<td>
+
+Enables the request_notification_permission command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`macos-permissions:deny-request-notification-permission`
+
+</td>
+<td>
+
+Denies the request_notification_permission command without any pre-configured scope.
 
 </td>
 </tr>

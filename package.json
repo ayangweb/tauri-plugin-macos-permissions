@@ -12,7 +12,9 @@
     "screen-recording",
     "microphone",
     "camera",
-    "input-monitoring"
+    "input-monitoring",
+    "location",
+    "notification"
   ],
   "repository": {
     "type": "git",

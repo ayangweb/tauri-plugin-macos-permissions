@@ -43,7 +43,7 @@ pub fn run() {
 }
 ```
 
-If you need to access the microphone or camera permissions, please update `src-tauri/Info.plist`：
+If you need to access the microphone, camera or location permissions, please update `src-tauri/Info.plist`：
 
 ```diff
 <?xml version="1.0" encoding="UTF-8"?>
@@ -55,9 +55,13 @@ If you need to access the microphone or camera permissions, please update `src-t
 +    <string>Describe why your app needs to use microphone permission</string>
 +    <key>NSCameraUsageDescription</key>
 +    <string>Describe why your app needs to use camera permissions</string>
++    <key>NSLocationUsageDescription</key>
++    <string>Describe why your app needs to use location permission</string>
 </dict>
 </plist>
 ```
+
+A sandboxed or hardened runtime app also needs the `com.apple.security.personal-information.location` entitlement to request location permission. Notification permission needs no `Info.plist` key or entitlement, but is only available to a bundled, signed app.
 
 Afterwards all the plugin's APIs are available through the JavaScript guest bindings:
 
@@ -84,6 +88,41 @@ console.log(authorized); // true
 | `requestCameraPermission`          | Request camera permission.           |
 | `checkInputMonitoringPermission`   | Check input monitoring permission.   |
 | `requestInputMonitoringPermission` | Request input monitoring permission. |
+| `getLocationPermissionStatus`      | Get the location permission status.  |
+| `checkLocationPermission`          | Check location permission.           |
+| `requestLocationPermission`        | Request location permission.         |
+| `getNotificationPermissionStatus`  | Get the notification permission status. |
+| `checkNotificationPermission`      | Check notification permission.       |
+| `requestNotificationPermission`    | Request notification permission.     |
+| `getNotificationSettings`          | Get the notification settings.       |
+
+`getLocationPermissionStatus` and `getNotificationPermissionStatus` resolve to `"notDetermined"`, `"restricted"`, `"denied"` or `"authorized"`; notifications can also be `"provisional"`. macOS only prompts once, so use them to tell a permission that can still be requested from one that has to be changed in System Settings.
+
+### Notification options
+
+`requestNotificationPermission` asks for alerts, sounds and badges by default. Pass options to change that:
+
+```ts
+import { requestNotificationPermission } from "tauri-plugin-macos-permissions-api";
+
+// No prompt: notifications arrive quietly in Notification Center until the user decides.
+await requestNotificationPermission({ provisional: true });
+
+// Sounds that play through Do Not Disturb. Requires the
+// com.apple.developer.usernotifications.critical-alerts entitlement from Apple.
+await requestNotificationPermission({ criticalAlert: true });
+```
+
+A user can grant permission and still turn off banners, sounds or badges. `getNotificationSettings` reports each one as `"enabled"`, `"disabled"` or `"notSupported"`:
+
+```ts
+import { getNotificationSettings } from "tauri-plugin-macos-permissions-api";
+
+const { status, alert, alertStyle, sound, badge, notificationCenter, lockScreen, criticalAlert, timeSensitive } =
+  await getNotificationSettings();
+```
+
+Time sensitive delivery is not requested. It is enabled by the `com.apple.developer.usernotifications.time-sensitive` entitlement and set per notification, and `timeSensitive` reports whether the user has left it on.
 
 ## Example
 
@@ -109,7 +148,7 @@ pnpm tauri dev
 
 - Use [FullDiskAccess](https://github.com/inket/FullDiskAccess/blob/846e04ea2b84fce843f47d7e7f3421189221829c/Sources/FullDiskAccess/FullDiskAccess.swift#L46) to check full disk access permission.
 
-- Use [objc2](https://github.com/madsmtm/objc2) to check and request microphone or camera permissions.
+- Use [objc2](https://github.com/madsmtm/objc2) to check and request microphone, camera, location or notification permissions.
 
 ## Who's Use It
 

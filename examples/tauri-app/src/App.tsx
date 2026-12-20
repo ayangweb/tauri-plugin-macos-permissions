@@ -13,6 +13,10 @@ import {
   requestCameraPermission,
   checkInputMonitoringPermission,
   requestInputMonitoringPermission,
+  checkLocationPermission,
+  requestLocationPermission,
+  checkNotificationPermission,
+  requestNotificationPermission,
 } from "tauri-plugin-macos-permissions-api";
 
 const App = () => {
@@ -23,6 +27,8 @@ const App = () => {
     microphonePermission: false,
     cameraPermission: false,
     inputMonitoringPermission: false,
+    locationPermission: false,
+    notificationPermission: false,
   });
 
   useMount(async () => {
@@ -32,6 +38,8 @@ const App = () => {
     state.microphonePermission = await checkMicrophonePermission();
     state.cameraPermission = await checkCameraPermission();
     state.inputMonitoringPermission = await checkInputMonitoringPermission();
+    state.locationPermission = await checkLocationPermission();
+    state.notificationPermission = await checkNotificationPermission();
   });
 
   const data = useCreation(() => {
@@ -102,6 +110,32 @@ const App = () => {
         label: "Input Monitoring Permission",
         value: state.inputMonitoringPermission,
         check: requestInputMonitoringPermission,
+      },
+      {
+        label: "Location Permission",
+        value: state.locationPermission,
+        check: async () => {
+          await requestLocationPermission();
+
+          const check = async () => {
+            state.locationPermission = await checkLocationPermission();
+
+            if (state.locationPermission) return;
+
+            setTimeout(check, 1000);
+          };
+
+          check();
+        },
+      },
+      {
+        label: "Notification Permission",
+        value: state.notificationPermission,
+        check: async () => {
+          await requestNotificationPermission();
+
+          state.notificationPermission = await checkNotificationPermission();
+        },
       },
     ];
   }, [{ ...state }]);
