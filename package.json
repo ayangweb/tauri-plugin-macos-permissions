@@ -1,6 +1,6 @@
 {
   "name": "tauri-plugin-macos-permissions-api",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "author": "ayangweb",
   "description": "Support for checking and requesting macos system permissions.",
   "keywords": [
