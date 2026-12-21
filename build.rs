@@ -11,6 +11,13 @@ const COMMANDS: &[&str] = &[
     "request_camera_permission",
     "check_input_monitoring_permission",
     "request_input_monitoring_permission",
+    "get_location_permission_status",
+    "check_location_permission",
+    "request_location_permission",
+    "get_notification_settings",
+    "get_notification_permission_status",
+    "check_notification_permission",
+    "request_notification_permission",
 ];
 
 fn main() {

@@ -343,6 +343,18 @@
           "markdownDescription": "Denies the check_input_monitoring_permission command without any pre-configured scope."
         },
         {
+          "description": "Enables the check_location_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-check-location-permission",
+          "markdownDescription": "Enables the check_location_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the check_location_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-check-location-permission",
+          "markdownDescription": "Denies the check_location_permission command without any pre-configured scope."
+        },
+        {
           "description": "Enables the check_microphone_permission command without any pre-configured scope.",
           "type": "string",
           "const": "allow-check-microphone-permission",
@@ -355,6 +367,18 @@
           "markdownDescription": "Denies the check_microphone_permission command without any pre-configured scope."
         },
         {
+          "description": "Enables the check_notification_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-check-notification-permission",
+          "markdownDescription": "Enables the check_notification_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the check_notification_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-check-notification-permission",
+          "markdownDescription": "Denies the check_notification_permission command without any pre-configured scope."
+        },
+        {
           "description": "Enables the check_screen_recording_permission command without any pre-configured scope.",
           "type": "string",
           "const": "allow-check-screen-recording-permission",
@@ -365,6 +389,42 @@
           "type": "string",
           "const": "deny-check-screen-recording-permission",
           "markdownDescription": "Denies the check_screen_recording_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the get_location_permission_status command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-get-location-permission-status",
+          "markdownDescription": "Enables the get_location_permission_status command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the get_location_permission_status command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-get-location-permission-status",
+          "markdownDescription": "Denies the get_location_permission_status command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the get_notification_permission_status command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-get-notification-permission-status",
+          "markdownDescription": "Enables the get_notification_permission_status command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the get_notification_permission_status command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-get-notification-permission-status",
+          "markdownDescription": "Denies the get_notification_permission_status command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the get_notification_settings command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-get-notification-settings",
+          "markdownDescription": "Enables the get_notification_settings command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the get_notification_settings command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-get-notification-settings",
+          "markdownDescription": "Denies the get_notification_settings command without any pre-configured scope."
         },
         {
           "description": "Enables the request_accessibility_permission command without any pre-configured scope.",
@@ -415,6 +475,18 @@
           "markdownDescription": "Denies the request_input_monitoring_permission command without any pre-configured scope."
         },
         {
+          "description": "Enables the request_location_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-request-location-permission",
+          "markdownDescription": "Enables the request_location_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the request_location_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-request-location-permission",
+          "markdownDescription": "Denies the request_location_permission command without any pre-configured scope."
+        },
+        {
           "description": "Enables the request_microphone_permission command without any pre-configured scope.",
           "type": "string",
           "const": "allow-request-microphone-permission",
@@ -425,6 +497,18 @@
           "type": "string",
           "const": "deny-request-microphone-permission",
           "markdownDescription": "Denies the request_microphone_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the request_notification_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-request-notification-permission",
+          "markdownDescription": "Enables the request_notification_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the request_notification_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-request-notification-permission",
+          "markdownDescription": "Denies the request_notification_permission command without any pre-configured scope."
         },
         {
           "description": "Enables the request_screen_recording_permission command without any pre-configured scope.",
@@ -439,10 +523,10 @@
           "markdownDescription": "Denies the request_screen_recording_permission command without any pre-configured scope."
         },
         {
-          "description": "Default permissions for the plugin\n#### This default permission set includes:\n\n- `allow-check-accessibility-permission`\n- `allow-request-accessibility-permission`\n- `allow-check-full-disk-access-permission`\n- `allow-request-full-disk-access-permission`\n- `allow-check-screen-recording-permission`\n- `allow-request-screen-recording-permission`\n- `allow-check-microphone-permission`\n- `allow-request-microphone-permission`\n- `allow-check-camera-permission`\n- `allow-request-camera-permission`\n- `allow-check-input-monitoring-permission`\n- `allow-request-input-monitoring-permission`",
+          "description": "Default permissions for the plugin\n#### This default permission set includes:\n\n- `allow-check-accessibility-permission`\n- `allow-request-accessibility-permission`\n- `allow-check-full-disk-access-permission`\n- `allow-request-full-disk-access-permission`\n- `allow-check-screen-recording-permission`\n- `allow-request-screen-recording-permission`\n- `allow-check-microphone-permission`\n- `allow-request-microphone-permission`\n- `allow-check-camera-permission`\n- `allow-request-camera-permission`\n- `allow-check-input-monitoring-permission`\n- `allow-request-input-monitoring-permission`\n- `allow-get-location-permission-status`\n- `allow-check-location-permission`\n- `allow-request-location-permission`\n- `allow-get-notification-settings`\n- `allow-get-notification-permission-status`\n- `allow-check-notification-permission`\n- `allow-request-notification-permission`",
           "type": "string",
           "const": "default",
-          "markdownDescription": "Default permissions for the plugin\n#### This default permission set includes:\n\n- `allow-check-accessibility-permission`\n- `allow-request-accessibility-permission`\n- `allow-check-full-disk-access-permission`\n- `allow-request-full-disk-access-permission`\n- `allow-check-screen-recording-permission`\n- `allow-request-screen-recording-permission`\n- `allow-check-microphone-permission`\n- `allow-request-microphone-permission`\n- `allow-check-camera-permission`\n- `allow-request-camera-permission`\n- `allow-check-input-monitoring-permission`\n- `allow-request-input-monitoring-permission`"
+          "markdownDescription": "Default permissions for the plugin\n#### This default permission set includes:\n\n- `allow-check-accessibility-permission`\n- `allow-request-accessibility-permission`\n- `allow-check-full-disk-access-permission`\n- `allow-request-full-disk-access-permission`\n- `allow-check-screen-recording-permission`\n- `allow-request-screen-recording-permission`\n- `allow-check-microphone-permission`\n- `allow-request-microphone-permission`\n- `allow-check-camera-permission`\n- `allow-request-camera-permission`\n- `allow-check-input-monitoring-permission`\n- `allow-request-input-monitoring-permission`\n- `allow-get-location-permission-status`\n- `allow-check-location-permission`\n- `allow-request-location-permission`\n- `allow-get-notification-settings`\n- `allow-get-notification-permission-status`\n- `allow-check-notification-permission`\n- `allow-request-notification-permission`"
         }
       ]
     }

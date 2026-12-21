@@ -6,5 +6,7 @@
     <string>The app requires access to your microphone for the voice recording feature.</string>
     <key>NSCameraUsageDescription</key>
     <string>The app requires access to your camera for capturing photos and videos.</string>
+    <key>NSLocationUsageDescription</key>
+    <string>The app requires access to your location to show where you are.</string>
 </dict>
 </plist>
